@@ -1,0 +1,75 @@
+import { Destination, TravelCategory } from './types';
+
+export const DESTINATIONS: Destination[] = [
+  {
+    id: '1',
+    name: 'Santorini',
+    country: 'Greece',
+    description: 'Stunning sunsets and white-washed buildings overlooking the Aegean Sea.',
+    image: 'https://picsum.photos/seed/santorini/800/600',
+    category: 'Luxury',
+    priceRange: '$$$',
+    rating: 4.9,
+  },
+  {
+    id: '2',
+    name: 'Machu Picchu',
+    country: 'Peru',
+    description: 'An ancient Incan citadel set high in the Andes Mountains.',
+    image: 'https://picsum.photos/seed/machupicchu/800/600',
+    category: 'Adventure',
+    priceRange: '$$',
+    rating: 4.8,
+  },
+  {
+    id: '3',
+    name: 'Kyoto',
+    country: 'Japan',
+    description: 'Traditional temples, sublime gardens, and colorful shrines.',
+    image: 'https://picsum.photos/seed/kyoto/800/600',
+    category: 'Cultural',
+    priceRange: '$$',
+    rating: 4.7,
+  },
+  {
+    id: '4',
+    name: 'Bali',
+    country: 'Indonesia',
+    description: 'Tropical paradise with lush jungles and pristine beaches.',
+    image: 'https://picsum.photos/seed/bali/800/600',
+    category: 'Beach',
+    priceRange: '$',
+    rating: 4.6,
+  },
+  {
+    id: '5',
+    name: 'Swiss Alps',
+    country: 'Switzerland',
+    description: 'Breathtaking mountain peaks and world-class skiing.',
+    image: 'https://picsum.photos/seed/alps/800/600',
+    category: 'Mountain',
+    priceRange: '$$$$',
+    rating: 4.9,
+  },
+  {
+    id: '6',
+    name: 'Marrakech',
+    country: 'Morocco',
+    description: 'Vibrant souks, stunning palaces, and beautiful gardens.',
+    image: 'https://picsum.photos/seed/marrakech/800/600',
+    category: 'Cultural',
+    priceRange: '$$',
+    rating: 4.5,
+  }
+];
+
+export const CATEGORIES: { name: TravelCategory; icon: string; description: string }[] = [
+  { name: 'Adventure', icon: 'Mountain', description: 'Thrilling experiences for the bold.' },
+  { name: 'Luxury', icon: 'Gem', description: 'Premium comfort and exclusive stays.' },
+  { name: 'Budget', icon: 'Wallet', description: 'Explore the world without breaking the bank.' },
+  { name: 'Family', icon: 'Users', description: 'Memorable trips for all ages.' },
+  { name: 'Solo', icon: 'User', description: 'Discover yourself while exploring the globe.' },
+  { name: 'Cultural', icon: 'Landmark', description: 'Immerse yourself in local traditions.' },
+  { name: 'Beach', icon: 'Palmtree', description: 'Sun, sand, and relaxation.' },
+  { name: 'Mountain', icon: 'Tent', description: 'Fresh air and majestic views.' },
+];
